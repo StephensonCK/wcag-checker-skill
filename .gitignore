@@ -1,0 +1,6 @@
+# Mac OS
+.DS_Store
+
+# Eval workspace (dev-only, not needed for users)
+wcag-checker/evals/
+wcag-checker-workspace/
