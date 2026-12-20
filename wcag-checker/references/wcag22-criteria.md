@@ -1,6 +1,6 @@
 # WCAG 2.2 Success Criteria Reference
 
-All 78 success criteria for WCAG 2.2, grouped by Principle → Guideline → Criterion.
+All 86 success criteria for WCAG 2.2, grouped by Principle → Guideline → Criterion.
 Criteria marked 🆕 are new in WCAG 2.2 (not present in WCAG 2.1).
 
 ---
@@ -57,7 +57,7 @@ Make it easier for users to see and hear content including separating foreground
 | 1.4.8 | Visual Presentation | AAA | For the visual presentation of blocks of text, users can select foreground and background colors, width is no more than 80 characters, text is not justified, line spacing is at least 1.5 within paragraphs, and text can be resized without assistive technology. |
 | 1.4.9 | Images of Text (No Exception) | AAA | Images of text are only used for pure decoration or where a particular presentation is essential. |
 | 1.4.10 | Reflow | AA | Content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for: Vertical-scrolling content at a width equivalent to 320 CSS pixels; Horizontal-scrolling content at a height equivalent to 256 CSS pixels. |
-| 1.4.11 | Non-text Contrast | AA | The visual presentation of UI components and graphical objects has a contrast ratio of at least 3:1 against adjacent color(s). |
+| 1.4.11 | Non-text Contrast | AA | Visual information needed to identify UI components and their states, and parts of graphics needed to understand the content, have a contrast ratio of at least 3:1 against adjacent color(s). Exceptions: inactive components, appearance set by the browser and not changed by the author, and graphics whose particular presentation is essential. |
 | 1.4.12 | Text Spacing | AA | No loss of content or functionality occurs by setting: line height to at least 1.5x font size; letter spacing to at least 0.12x font size; word spacing to at least 0.16x font size; spacing following paragraphs to at least 2x font size. |
 | 1.4.13 | Content on Hover or Focus | AA | Where receiving and then removing pointer hover or keyboard focus triggers additional content to appear and then disappear, the additional content is dismissible, hoverable, and persistent. |
 
@@ -82,7 +82,7 @@ Provide users enough time to read and use content.
 | ID | Name | Level | Description |
 |----|------|-------|-------------|
 | 2.2.1 | Timing Adjustable | A | For each time limit that is set by the content, the user can turn off, adjust, or extend the time limit (except real-time events or essential limits). |
-| 2.2.2 | Pause, Stop, Hide | A | For moving, blinking, scrolling, or auto-updating information, the user can pause, stop, or hide it. |
+| 2.2.2 | Pause, Stop, Hide | A | For moving, blinking, or scrolling information that starts automatically, lasts more than 5 seconds, and is shown alongside other content, the user can pause, stop, or hide it. For auto-updating information that starts automatically and is shown alongside other content, the user can pause, stop, or hide it, or control how often it updates. Essential cases are excepted. |
 | 2.2.3 | No Timing | AAA | Timing is not an essential part of the event or activity presented by the content. |
 | 2.2.4 | Interruptions | AAA | Interruptions can be postponed or suppressed by the user, except interruptions involving an emergency. |
 | 2.2.5 | Re-authenticating | AAA | When an authenticated session expires, the user can continue the activity without loss of data after re-authenticating. |
@@ -112,9 +112,9 @@ Provide ways to help users navigate, find content, and determine where they are.
 | 2.4.8 | Location | AAA | Information about the user's location within a set of Web pages is available. |
 | 2.4.9 | Link Purpose (Link Only) | AAA | A mechanism is available to allow the purpose of each link to be identified from link text alone. |
 | 2.4.10 | Section Headings | AAA | Section headings are used to organize the content. |
-| 2.4.11 | Focus Appearance | AA | 🆕 NEW in WCAG 2.2. When a UI component receives keyboard focus, the focus indicator: encloses the component or sub-component, has a contrast ratio of at least 3:1 between focused and unfocused states, and has a minimum area of the perimeter of the unfocused component multiplied by 2 CSS pixels. |
-| 2.4.12 | Focus Appearance (Enhanced) | AAA | 🆕 NEW in WCAG 2.2. When a UI component receives keyboard focus, the focus indicator has an area greater than or equal to the area of a 2 CSS pixel perimeter of the unfocused component and a contrast ratio of at least 4.5:1. |
-| 2.4.13 | Focus Appearance (further detail) | AAA | See 2.4.12. |
+| 2.4.11 | Focus Not Obscured (Minimum) | AA | 🆕 NEW in WCAG 2.2. When a UI component receives keyboard focus, the component is not entirely hidden by author-created content. |
+| 2.4.12 | Focus Not Obscured (Enhanced) | AAA | 🆕 NEW in WCAG 2.2. When a UI component receives keyboard focus, no part of the component is hidden by author-created content. |
+| 2.4.13 | Focus Appearance | AAA | 🆕 NEW in WCAG 2.2. When the keyboard focus indicator is visible, an area of it is at least as large as a 2 CSS pixel thick perimeter of the unfocused component, and has a contrast ratio of at least 3:1 between the focused and unfocused states. Exceptions: the browser sets the indicator and the author cannot change it, or the author changes neither the indicator nor its background color. |
 
 ### Guideline 2.5 Input Modalities
 Make it easier for users to operate functionality through various inputs beyond keyboard.
@@ -128,7 +128,7 @@ Make it easier for users to operate functionality through various inputs beyond 
 | 2.5.5 | Target Size (Enhanced) | AAA | The size of the target for pointer inputs is at least 44 by 44 CSS pixels, except where the target is inline, a user agent control, or the small target is essential. |
 | 2.5.6 | Concurrent Input Mechanisms | AAA | Web content does not restrict use of input modalities available on a platform except where the restriction is essential. |
 | 2.5.7 | Dragging Movements | AA | 🆕 NEW in WCAG 2.2. All functionality that uses a dragging movement for operation can be achieved by a single pointer without dragging, unless dragging is essential or the function is determined by the user agent and not modified by the author. |
-| 2.5.8 | Target Size (Minimum) | AA | 🆕 NEW in WCAG 2.2. The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except where: the target offset is at least 24px in all directions; the target is inline; the target size is determined by the user agent; the target is essential. |
+| 2.5.8 | Target Size (Minimum) | AA | 🆕 NEW in WCAG 2.2. The size of the target for pointer inputs is at least 24 by 24 CSS pixels, except when: smaller targets are spaced so that 24px circles centered on them do not overlap another target or circle; another control on the same page does the same thing and meets this size; the target is in a sentence or limited by line height; the browser sets the size; or the size is essential or legally required. |
 
 ---
 
@@ -171,8 +171,8 @@ Help users avoid and correct mistakes.
 | 3.3.5 | Help | AAA | Context-sensitive help is available. |
 | 3.3.6 | Error Prevention (All) | AAA | For Web pages that require the user to submit information, submissions are reversible, checked, or confirmed. |
 | 3.3.7 | Redundant Entry | A | 🆕 NEW in WCAG 2.2. Information previously entered by or provided to the user that is required to be entered again in the same process is either auto-populated, or available for the user to select, except when re-entering the information is essential, the information is required for security purposes, or previously entered information is no longer valid. |
-| 3.3.8 | Accessible Authentication (Minimum) | AA | 🆕 NEW in WCAG 2.2. A cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process unless: an alternative authentication method is available that does not rely on a cognitive function test; a mechanism is available to assist the user in completing the cognitive function test. |
-| 3.3.9 | Accessible Authentication (Enhanced) | AAA | 🆕 NEW in WCAG 2.2. A cognitive function test is not required for any step in an authentication process without exception. |
+| 3.3.8 | Accessible Authentication (Minimum) | AA | 🆕 NEW in WCAG 2.2. A cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process unless that step offers at least one of: another method without such a test; a way to help complete it, such as password manager support or copy and paste; recognizing objects; or identifying non-text content the user provided. |
+| 3.3.9 | Accessible Authentication (Enhanced) | AAA | 🆕 NEW in WCAG 2.2. A cognitive function test is not required for any step in an authentication process unless that step offers another method without such a test, or a way to help complete it. |
 
 ---
 
@@ -182,9 +182,10 @@ Help users avoid and correct mistakes.
 ### Guideline 4.1 Compatible
 Maximize compatibility with current and future user agents, including assistive technologies.
 
+4.1.1 (Parsing) was removed in WCAG 2.2. Do not report it.
+
 | ID | Name | Level | Description |
 |----|------|-------|-------------|
-| 4.1.1 | Parsing | A | *(Obsolete in WCAG 2.2 — was about HTML parsing errors, now considered always passing if using valid HTML5.)* In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique. |
 | 4.1.2 | Name, Role, Value | A | For all UI components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
 | 4.1.3 | Status Messages | AA | In content implemented using markup languages, status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus. |
 
@@ -196,23 +197,24 @@ The following criteria are NEW in WCAG 2.2 (not in WCAG 2.1):
 
 | ID | Name | Level | Summary |
 |----|------|-------|---------|
-| 2.4.11 | Focus Appearance | AA | Focus indicators must have minimum size and contrast |
-| 2.4.12 | Focus Appearance (Enhanced) | AAA | Stronger focus indicator requirements |
+| 2.4.11 | Focus Not Obscured (Minimum) | AA | The focused item must not be completely hidden |
+| 2.4.12 | Focus Not Obscured (Enhanced) | AAA | No part of the focused item may be hidden |
+| 2.4.13 | Focus Appearance | AAA | Focus indicators must be large enough and have enough contrast |
 | 2.5.7 | Dragging Movements | AA | Dragging actions need a single-pointer alternative |
 | 2.5.8 | Target Size (Minimum) | AA | Interactive targets must be at least 24×24 CSS px |
 | 3.2.6 | Consistent Help | A | Help mechanisms must appear consistently across pages |
 | 3.3.7 | Redundant Entry | A | Don't make users re-enter information they've already provided |
 | 3.3.8 | Accessible Authentication (Minimum) | AA | Authentication must not rely solely on cognitive function tests |
-| 3.3.9 | Accessible Authentication (Enhanced) | AAA | No cognitive tests in authentication, no exceptions |
+| 3.3.9 | Accessible Authentication (Enhanced) | AAA | Like 3.3.8, without the object and personal content exceptions |
 
-Note: 2.4.13 was removed/merged and 4.1.1 (Parsing) is now considered obsolete in WCAG 2.2.
+4.1.1 (Parsing) was removed in WCAG 2.2.
 
 ---
 
 ## Level Summary
 
-- **Level A** (most critical): 30 criteria — the minimum level of conformance
-- **Level AA** (standard): 20 additional criteria — the widely adopted standard (A + AA = 50 total)
-- **Level AAA** (enhanced): 28 additional criteria — highest level of conformance
+- **Level A** (most critical): 31 criteria, the minimum level of conformance
+- **Level AA** (standard): 24 additional criteria, the widely adopted standard (A + AA = 55 total)
+- **Level AAA** (enhanced): 31 additional criteria, the highest level of conformance
 
 When auditing for Level AA, check all Level A and Level AA criteria.

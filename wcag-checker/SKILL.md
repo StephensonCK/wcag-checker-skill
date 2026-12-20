@@ -34,20 +34,21 @@ Identify what conformance level the user wants. If they don't say, default to **
 includes all Level A criteria). Let them know which level you're auditing to.
 
 If the content is limited (e.g. a snippet, not a full page), be transparent about which criteria
-you cannot assess — and mark them N/A rather than PASS.
+you cannot assess — mark them PARTIAL and say what is needed to test them. Never mark them PASS.
 
 ## Step 2 — Load the WCAG 2.2 Reference
 
-Read `references/wcag22-criteria.md` now. It lists all 78 success criteria organised by principle
+Read `references/wcag22-criteria.md` now. It lists all 86 success criteria organised by principle
 (Perceivable, Operable, Understandable, Robust) and level (A / AA / AAA). You need this to know
 exactly what to check. Do not skip reading it.
 
 ## Step 3 — Evaluate Each Criterion
 
-For every criterion that is **applicable** to the content type provided:
+For every criterion at the target conformance level (and below) that is **applicable** to the content
+type provided:
 
 1. Examine the content against the criterion's definition.
-2. Assign one of three verdicts:
+2. Assign a verdict:
    - ✅ **PASS** — content clearly meets the criterion
    - ❌ **FAIL** — content clearly violates the criterion
    - ⚠️ **PARTIAL** — criterion is partially met, or cannot be fully determined from the snippet
@@ -105,7 +106,8 @@ Use this exact structure:
 [continue for each criterion...]
 ```
 
-Follow this pattern for every criterion, grouped by principle and guideline.
+Follow this pattern for every criterion, grouped by principle and guideline. Add a 🆕 badge after the
+name of any criterion that is new in WCAG 2.2.
 
 ## Step 5 — Prioritised Action Plan
 
@@ -170,13 +172,12 @@ on criteria that can't be evaluated.
 
 **Highlight WCAG 2.2 new criteria.** The following criteria are NEW in WCAG 2.2 (not in 2.1) —
 call these out explicitly so the user knows what changed:
-- 2.4.11 Focus Appearance (AA)
-- 2.4.12 Focus Appearance (AAA) 
-- 2.4.13 Focus Appearance (AAA) — note: 2.4.11 is the AA one
-- 2.5.3 Label in Name (A) — existed in 2.1, unchanged
+- 2.4.11 Focus Not Obscured (Minimum) (AA) — NEW in 2.2
+- 2.4.12 Focus Not Obscured (Enhanced) (AAA) — NEW in 2.2
+- 2.4.13 Focus Appearance (AAA) — NEW in 2.2
 - 2.5.7 Dragging Movements (AA) — NEW in 2.2
 - 2.5.8 Target Size (Minimum) (AA) — NEW in 2.2
 - 3.2.6 Consistent Help (A) — NEW in 2.2
 - 3.3.7 Redundant Entry (A) — NEW in 2.2
 - 3.3.8 Accessible Authentication (Minimum) (AA) — NEW in 2.2
-- 3.3.9 Accessible Authentication (Enhanced) (AAA) —
+- 3.3.9 Accessible Authentication (Enhanced) (AAA) — NEW in 2.2

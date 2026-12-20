@@ -13,7 +13,7 @@ A Claude skill that audits any content against the **Web Content Accessibility G
 Point it at any content — HTML, Markdown, a UI component description, or a document — and it will:
 
 - Evaluate each applicable WCAG 2.2 success criterion and return a **✅ PASS**, **❌ FAIL**, **⚠️ PARTIAL**, or **— N/A** verdict
-- Highlight the **8 criteria that are new in WCAG 2.2** (not present in WCAG 2.1) with a 🆕 badge
+- Highlight the **9 criteria that are new in WCAG 2.2** (not present in WCAG 2.1) with a 🆕 badge
 - Provide a **summary table** of all verdicts at a glance
 - Give **specific, actionable remediation steps** with corrected code examples for every failure
 - Produce a **prioritised action plan** ranked by severity (Level A failures first)
@@ -38,13 +38,15 @@ This skill explicitly checks the criteria that are **new in WCAG 2.2** and not p
 
 | Criterion | Level | What it checks |
 |---|---|---|
-| 2.4.11 Focus Appearance | AA | Focus indicators must meet minimum size and contrast |
+| 2.4.11 Focus Not Obscured (Minimum) | AA | The focused item must not be completely hidden |
+| 2.4.12 Focus Not Obscured (Enhanced) | AAA | No part of the focused item may be hidden |
+| 2.4.13 Focus Appearance | AAA | Focus indicators must be large enough and have enough contrast |
 | 2.5.7 Dragging Movements | AA | Dragging actions need a single-pointer alternative |
 | 2.5.8 Target Size (Minimum) | AA | Interactive targets must be at least 24×24 CSS pixels |
 | 3.2.6 Consistent Help | A | Help mechanisms must appear consistently across pages |
 | 3.3.7 Redundant Entry | A | Don't make users re-enter information they've already provided |
 | 3.3.8 Accessible Authentication (Minimum) | AA | Authentication must not rely solely on cognitive function tests |
-| 3.3.9 Accessible Authentication (Enhanced) | AAA | No cognitive tests in authentication, no exceptions |
+| 3.3.9 Accessible Authentication (Enhanced) | AAA | Like 3.3.8, without the object and personal content exceptions |
 
 ---
 
@@ -64,7 +66,7 @@ This skill explicitly checks the criteria that are **new in WCAG 2.2** and not p
 | ✅ PASS     | 14    |
 | ❌ FAIL     | 19    |
 | ⚠️ PARTIAL  | 4     |
-| — N/A       | 21    |
+| — N/A       | 18    |
 | **Total applicable** | 37 |
 
 **Overall conformance:** DOES NOT CONFORM to WCAG 2.2 Level AA
@@ -91,22 +93,15 @@ This skill explicitly checks the criteria that are **new in WCAG 2.2** and not p
 
 ## Installation
 
-### Option 1: Install the `.skill` file directly
+### Claude apps
 
 1. Download [`wcag-checker.skill`](./wcag-checker.skill)
-2. Open Claude (desktop app or Claude Code)
-3. Drag the `.skill` file into the Claude window, or run:
-   ```bash
-   claude skill install wcag-checker.skill
-   ```
+2. Turn on code execution
+3. In Claude, go to Customize, then Skills, and upload the file
 
-### Option 2: Use the source
+### Claude Code
 
-Clone this repo and point Claude at the skill folder:
-```bash
-git clone https://github.com/YOUR_USERNAME/wcag-checker-skill.git
-```
-Then in Claude Code, add the skill path to your configuration.
+Copy the `wcag-checker` folder into `~/.claude/skills/`.
 
 ---
 
@@ -151,7 +146,7 @@ wcag-checker.skill              ← Install this in Claude
 wcag-checker/
 ├── SKILL.md                    ← Skill instructions
 └── references/
-    └── wcag22-criteria.md      ← Full WCAG 2.2 criteria reference (all 78 criteria)
+    └── wcag22-criteria.md      ← Full WCAG 2.2 criteria reference (all 86 criteria)
 ```
 
 ---
